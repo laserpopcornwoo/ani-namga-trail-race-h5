@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <title>2026 阿尼南迦跑山赛</title>
+    <meta name="description" content="2026.08.08 甘肃·武威·天祝，见证自己的人生第一次高海拔越野。" />
+    <meta property="og:title" content="2026 阿尼南迦跑山赛" />
+    <meta property="og:description" content="2026.08.08 甘肃·武威·天祝，见证自己的人生第一次高海拔越野。" />
+    <link rel="stylesheet" href="./assets/styles.css" />
+  </head>
+  <body>
+    <div class="page-shell">
+      <section class="demo-panel" aria-label="Demo 状态切换">
+        <div>
+          <strong>Demo 状态</strong>
+          <span>仅预览使用</span>
+        </div>
+        <label>
+          用户
+          <select id="scenarioSelect">
+            <option value="external">外部用户</option>
+            <option value="inAppUnregistered">App 内未报名</option>
+            <option value="registeredIncompleteAndroid">已报名未完成</option>
+            <option value="registeredCompleteIos">已报名已完成</option>
+          </select>
+        </label>
+        <label>
+          系统
+          <select id="platformSelect">
+            <option value="ios">iOS</option>
+            <option value="android">Android</option>
+          </select>
+        </label>
+      </section>
+
+      <header class="hero" id="top">
+        <div class="hero-topbar" aria-hidden="true">
+          <span>‹</span>
+          <span>↗</span>
+        </div>
+        <div class="hero-content">
+          <p class="eyebrow">GANSU · WUWEI · TIANZHU</p>
+          <div class="hero-year">2026</div>
+          <div class="hero-poster-word">TRAIL</div>
+          <h1 id="eventTitle">2026 阿尼南迦跑山赛</h1>
+          <p class="subtitle" id="eventSubtitle">ANI NAMGA TRAIL RACE</p>
+          <p class="hero-intro">
+            在天祝当地人的口中，「阿尼南迦」是一座神山，也是一片世代生活的土地。2026.08.08 甘肃·武威·天祝，见证自己的人生第一次高海拔越野。
+          </p>
+          <div class="hero-meta">
+            <div class="hero-meta-card">
+              <small>活动时间</small>
+              <strong id="eventDate">2026年8月8日</strong>
+            </div>
+            <div class="hero-meta-card">
+              <small>活动地点</small>
+              <strong id="eventLocation">甘肃省武威市天祝县大红沟镇</strong>
+            </div>
+          </div>
+          <div class="countdown-card">
+            <span>距离开赛日</span>
+            <strong id="countdownDays">-- 天</strong>
+          </div>
+          <div class="scroll-cue" aria-hidden="true">
+            <i></i>
+            <i></i>
+          </div>
+        </div>
+      </header>
+
+      <nav class="quick-nav" id="quickNav" aria-label="页面导航"></nav>
+
+      <main>
+        <section class="section" id="registrationSection"></section>
+        <section class="section" id="prepSection"></section>
+        <section class="section" id="routesSection"></section>
+        <section class="section rules-entry" id="rulesSection">
+          <a href="./rules.html">点击查看更多竞赛规程</a>
+        </section>
+      </main>
+    </div>
+
+    <div class="bottom-action">
+      <button id="primaryAction" type="button">下载 / 打开 App</button>
+    </div>
+
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+    <script type="module" src="./assets/app.js"></script>
+  </body>
+</html>
